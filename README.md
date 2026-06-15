@@ -24,7 +24,9 @@ Hệ thống được phát triển với kiến trúc tách biệt hoàn toàn 
   - Duyệt hoặc Từ chối hồ sơ kèm phản hồi/nhận xét cho thí sinh.
   - **Tự động gửi email thông báo**: Hệ thống tự động gửi email thông báo kết quả chi tiết cho thí sinh ngay khi Admin cập nhật trạng thái hồ sơ.
 * **Tìm Kiếm Nâng Cao (Smart Search)**: Bộ lọc tối ưu hóa tìm kiếm hồ sơ theo Họ tên, Email, CCCD hoặc Mã hồ sơ (ID) với độ chính xác cao và hiệu năng mượt mà.
-
+Tài khoản trải nghiệm hệ thống (Admin):
+Email: admin@admission.edu.vn
+  passwword:Admin@123
 ---
 
 ## 🛠️ Công Nghệ Sử Dụng
